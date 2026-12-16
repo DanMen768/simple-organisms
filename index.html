@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Изучаем мир простейших одноклеточных организмов.">
+    <title>Мир простейших | Биология</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-content">
+        <a href="#" class="logo">БИОЛОГИЯ<span>.</span></a>
+        <nav class="navigation">
+            <a href="#about">О простейших</a>
+            <a href="#organisms">Представители</a>
+            <a href="#structure">Строение</a>
+            <a href="#life">Жизнь</a>
+        </nav>
+        <a href="#about" class="header-button">Изучать ↗</a>
+    </div>
+</header>
+
+<main>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-main">
+                <h1>Мир, который <span>невозможно увидеть.</span></h1>
+                <p class="hero-description">
+                    Познакомься с простейшими организмами —
+                    удивительными существами, для жизни которых
+                    достаточно всего одной клетки.
+                </p>
+                <a href="#about" class="main-button">
+                    Начать изучение <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-side">
+                <div class="visual-circle">
+                    <div class="visual-orbit orbit-one"></div>
+                    <div class="visual-orbit orbit-two"></div>
+                    <div class="visual-cell">
+                        <div class="visual-nucleus"></div>
+                    </div>
+                    <span class="particle particle-one"></span>
+                    <span class="particle particle-two"></span>
+                    <span class="particle particle-three"></span>
+                </div>
+
+                <div class="visual-caption">
+                    <h3>Жизнь в одной клетке</h3>
+                    <p>Один организм. Одна клетка. Целый мир процессов.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="container hero-bottom">
+            <div class="hero-stat">
+                <span>01</span>
+                <p>Одноклеточное строение</p>
+            </div>
+            <div class="hero-stat">
+                <span>02</span>
+                <p>Самостоятельная жизнь</p>
+            </div>
+            <div class="hero-stat">
+                <span>03</span>
+                <p>Микроскопические размеры</p>
+            </div>
+            <div class="hero-scroll">ПРОКРУТИ ВНИЗ ↓</div>
+        </div>
+    </section>
+
+      <!-- О ПРОСТЕЙШИХ -->
+    <section class="about section" id="about">
+        <div class="about-decor" aria-hidden="true">
+            <span class="decor-blob blob-a"></span>
+            <span class="decor-blob blob-b"></span>
+            <span class="decor-blob blob-c"></span>
+            <span class="decor-particle p1"></span>
+            <span class="decor-particle p2"></span>
+            <span class="decor-particle p3"></span>
+            <span class="decor-particle p4"></span>
+            <span class="decor-particle p5"></span>
+        </div>
+
+        <div class="container">
+            <div class="section-heading reveal">
+                <div>
+                    <h2>Кто такие простейшие?</h2>
+                </div>
+                <p class="section-intro">
+                    Одноклеточные существа, которые дышат, двигаются,
+                    охотятся и размножаются — всё в пределах одной клетки.
+                </p>
+            </div>
+
+            <div class="about-showcase reveal">
+                <div class="about-text">
+                    <p class="about-lead">
+                        Простейшие — это <em>одноклеточные организмы</em>,
+                        тело которых состоит всего из одной клетки.
+                    </p>
+                    <p>
+                        Несмотря на небольшие размеры, эта клетка
+                        выполняет все необходимые для жизни функции.
+                    </p>
+                    <p>
+                        Большинство простейших обитает в воде,
+                        влажной почве или внутри других организмов.
+                        Увидеть их можно с помощью микроскопа.
+                    </p>
+                    <p>
+                        Они способны передвигаться, питаться,
+                        дышать, реагировать на окружающую среду
+                        и размножаться.
+                    </p>
+                </div>
+
+                <div class="about-visual">
+                    <div class="about-visual-inner">
+                        <span class="orbit orbit-1"></span>
+                        <span class="orbit orbit-2"></span>
+                        <svg class="about-cell-svg" viewBox="0 0 360 360" role="img" aria-label="Простейшее в капле воды">
+                            <defs>
+                                <radialGradient id="aboutCellBody" cx="42%" cy="38%">
+                                    <stop offset="0%" stop-color="#d0ddb8"/>
+                                    <stop offset="65%" stop-color="#94b186"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                                <radialGradient id="aboutCellNucleus">
+                                    <stop offset="0%" stop-color="#f5e8b8"/>
+                                    <stop offset="100%" stop-color="#c4a86a"/>
+                                </radialGradient>
+                                <radialGradient id="aboutCellVacuole">
+                                    <stop offset="0%" stop-color="#eaf4e5"/>
+                                    <stop offset="100%" stop-color="#b5d1ae"/>
+                                </radialGradient>
+                            </defs>
+
+                            <circle cx="180" cy="180" r="145" fill="none" stroke="rgba(195, 212, 195, 0.15)" stroke-width="1" stroke-dasharray="4 6"/>
+
+                            <path class="cell-body"
+                                d="M 95 180 C 80 150, 100 120, 140 100 C 180 80, 230 85, 265 110 C 300 135, 300 175, 285 210 C 270 245, 230 275, 180 280 C 130 285, 90 265, 75 230 C 60 200, 70 190, 95 180 Z"
+                                fill="url(#aboutCellBody)" stroke="#cbdab7" stroke-width="2" stroke-opacity="0.6"/>
+
+                            <path d="M 130 130 C 150 110, 190 105, 220 115 C 245 125, 260 145, 260 170 C 255 155, 235 135, 205 130 C 175 125, 145 135, 130 155 Z"
+                                fill="#e0ecd0" opacity="0.25"/>
+
+                            <circle class="cell-nucleus" cx="180" cy="180" r="42" fill="url(#aboutCellNucleus)" stroke="#f0e0a4" stroke-width="2"/>
+                            <circle cx="180" cy="180" r="16" fill="#a0844c" opacity="0.55"/>
+                            <circle cx="172" cy="172" r="4" fill="#8a6e3a" opacity="0.4"/>
+
+                            <circle class="cell-vacuole cell-vacuole-1" cx="245" cy="140" r="22" fill="url(#aboutCellVacuole)" stroke="#edf4e9" stroke-width="1.5"/>
+                            <circle cx="245" cy="140" r="10" fill="none" stroke="#b5d1ae" stroke-width="0.8" opacity="0.7"/>
+
+                            <circle class="cell-vacuole cell-vacuole-2" cx="115" cy="225" r="16" fill="url(#aboutCellVacuole)" stroke="#edf4e9" stroke-width="1.5"/>
+
+                            <circle class="cell-particle cell-particle-1" cx="140" cy="140" r="4" fill="#e8d498" opacity="0.75"/>
+                            <circle class="cell-particle cell-particle-2" cx="220" cy="230" r="3.5" fill="#e8d498" opacity="0.75"/>
+                            <circle class="cell-particle cell-particle-3" cx="205" cy="120" r="3" fill="#e8d498" opacity="0.7"/>
+                            <circle class="cell-particle cell-particle-4" cx="130" cy="260" r="3" fill="#e8d498" opacity="0.7"/>
+                            <circle class="cell-particle cell-particle-5" cx="255" cy="200" r="2.5" fill="#e8d498" opacity="0.7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-features reveal">
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"/>
+                            <circle cx="12" cy="12" r="3.5"/>
+                            <circle cx="8" cy="8" r="1" fill="currentColor"/>
+                            <circle cx="16" cy="9" r="0.8" fill="currentColor"/>
+                            <circle cx="9" cy="16" r="0.7" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="card-number">01</span>
+                    <h3>Одна клетка</h3>
+                    <p>Весь организм состоит из одной клетки.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 20h12"/>
+                            <path d="M9 20V8h6v12"/>
+                            <path d="M9 8V5h6v3"/>
+                            <circle cx="12" cy="14" r="2"/>
+                            <path d="M15 8c3 0 5 2 5 5"/>
+                        </svg>
+                    </div>
+                    <span class="card-number">02</span>
+                    <h3>Микроскопические размеры</h3>
+                    <p>Большинство представителей невозможно увидеть без микроскопа.</p>
+                </article>
+
+                <article class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="9"/>
+                            <path d="M7 12 L10 12 L12 8 L14 16 L16 12 L17 12"/>
+                        </svg>
+                    </div>
+                    <span class="card-number">03</span>
+                    <h3>Самостоятельная жизнь</h3>
+                    <p>Одна клетка выполняет все жизненные функции.</p>
+                </article>
+            </div>
+
+            <div class="about-stats reveal">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="1">0</span>
+                    <span class="stat-label">клетка вместо целого организма</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="70000" data-suffix="+">0</span>
+                    <span class="stat-label">видов описано учёными</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="350" data-suffix="+">0</span>
+                    <span class="stat-label">лет с первого наблюдения</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРЕДСТАВИТЕЛИ -->
+    <section class="organisms section" id="organisms">
+        <div class="container">
+            <div class="section-heading reveal">
+                <div>
+                    <h2>Три удивительных организма</h2>
+                </div>
+                <p class="section-intro">
+                    Познакомимся с наиболее известными
+                    представителями простейших.
+                </p>
+            </div>
+
+            <div class="organism-grid">
+
+                <!-- АМЁБА -->
+                <article class="organism-card reveal">
+                    <div class="organism-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/2/20/Amoeba_proteus.jpg"
+                            alt="Амёба обыкновенная под микроскопом"
+                            loading="lazy"
+                        >
+                        <span>01</span>
+                    </div>
+
+                    <div class="organism-model">
+                        <svg viewBox="0 0 400 280" class="cell-model" role="img" aria-label="Строение амёбы">
+                            <defs>
+                                <radialGradient id="amoebaBody" cx="45%" cy="40%">
+                                    <stop offset="0%" stop-color="#cbdab7"/>
+                                    <stop offset="65%" stop-color="#94b186"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                                <radialGradient id="amoebaCyto">
+                                    <stop offset="0%" stop-color="#b8cfa8" stop-opacity="0.55"/>
+                                    <stop offset="100%" stop-color="#8aad7e" stop-opacity="0.15"/>
+                                </radialGradient>
+                                <radialGradient id="amoebaNucleus">
+                                    <stop offset="0%" stop-color="#f5e8b8"/>
+                                    <stop offset="100%" stop-color="#c4a86a"/>
+                                </radialGradient>
+                                <radialGradient id="amoebaVacuole">
+                                    <stop offset="0%" stop-color="#eaf4e5"/>
+                                    <stop offset="100%" stop-color="#b5d1ae"/>
+                                </radialGradient>
+                                <radialGradient id="amoebaFood">
+                                    <stop offset="0%" stop-color="#d9a86b"/>
+                                    <stop offset="100%" stop-color="#7d5a2d"/>
+                                </radialGradient>
+                            </defs>
+
+                            <path class="model-part" data-organism-part="amoeba:pseudopodia"
+                                tabindex="0" role="button" aria-label="Ложноножки"
+                                d="M 120 95 Q 105 70 125 55 Q 150 42 175 55 Q 190 63 185 85
+                                   Q 210 80 245 82 Q 285 85 315 102 Q 342 118 340 145
+                                   Q 335 170 310 178 Q 295 183 285 188 Q 300 205 298 228
+                                   Q 290 245 268 245 Q 248 245 235 232 Q 225 248 205 252
+                                   Q 180 258 160 248 Q 145 240 142 222 Q 122 232 102 225
+                                   Q 82 215 80 195 Q 78 172 92 158 Q 78 145 76 122
+                                   Q 80 105 100 98 Q 110 95 120 95 Z"
+                                fill="url(#amoebaBody)" stroke="#cbdab7" stroke-width="2.5"/>
+
+                            <path class="model-part" data-organism-part="amoeba:cytoplasm"
+                                tabindex="0" role="button" aria-label="Цитоплазма"
+                                d="M 135 110 Q 130 90 150 82 Q 200 72 250 85 Q 295 98 300 130
+                                   Q 295 165 275 180 Q 255 210 230 220 Q 200 232 165 220
+                                   Q 130 208 115 190 Q 100 160 110 135 Q 118 120 135 110 Z"
+                                fill="url(#amoebaCyto)"/>
+
+                            <g fill="#8aad7e" opacity="0.55">
+                                <circle cx="150" cy="120" r="2"/><circle cx="180" cy="105" r="1.8"/>
+                                <circle cx="225" cy="110" r="2"/><circle cx="265" cy="128" r="1.8"/>
+                                <circle cx="255" cy="165" r="2"/><circle cx="215" cy="195" r="1.8"/>
+                                <circle cx="175" cy="205" r="2"/><circle cx="135" cy="175" r="1.8"/>
+                                <circle cx="105" cy="145" r="2"/><circle cx="240" cy="155" r="1.5"/>
+                                <circle cx="195" cy="145" r="1.5"/>
+                            </g>
+
+                            <circle class="model-part" data-organism-part="amoeba:nucleus"
+                                tabindex="0" role="button" aria-label="Ядро"
+                                cx="175" cy="155" r="26"
+                                fill="url(#amoebaNucleus)" stroke="#e8d498" stroke-width="2"/>
+                            <circle cx="175" cy="155" r="10" fill="#a0844c" opacity="0.65"/>
+
+                            <circle class="model-part" data-organism-part="amoeba:contractile"
+                                tabindex="0" role="button" aria-label="Сократительная вакуоль"
+                                cx="285" cy="118" r="15"
+                                fill="url(#amoebaVacuole)" stroke="#edf4e9" stroke-width="2"/>
+                            <circle cx="285" cy="118" r="7" fill="none" stroke="#b5d1ae" stroke-width="1"/>
+
+                            <circle class="model-part" data-organism-part="amoeba:food"
+                                tabindex="0" role="button" aria-label="Пищеварительная вакуоль"
+                                cx="120" cy="195" r="13"
+                                fill="url(#amoebaFood)" stroke="#e4d1a7" stroke-width="2"/>
+                            <circle cx="118" cy="193" r="3" fill="#a8834a" opacity="0.7"/>
+                            <circle cx="123" cy="198" r="2" fill="#a8834a" opacity="0.5"/>
+
+                            <circle cx="248" cy="205" r="9" fill="#c6a978" fill-opacity="0.7" stroke="#e4d1a7" stroke-width="1.5"/>
+                            <ellipse cx="255" cy="90" rx="5" ry="4" fill="#8b6534" opacity="0.8"/>
+
+                            <g font-family="Manrope, sans-serif" font-size="9.5" fill="#c3d4c3" opacity="0.9">
+                                <text x="175" y="200" text-anchor="middle">Ядро</text>
+                                <text x="130" y="36" text-anchor="middle">Ложноножка</text>
+                                <text x="285" y="94" text-anchor="middle">Сокр. вакуоль</text>
+                                <text x="82" y="228" text-anchor="middle">Пищ. вакуоль</text>
+                                <text x="200" y="152" text-anchor="middle" fill="#8aad7e">Цитоплазма</text>
+                            </g>
+                        </svg>
+
+                        <div class="model-info" data-organism-info="amoeba">
+                            <strong>Выбери элемент модели</strong>
+                            <p>Нажми на часть амёбы, чтобы узнать о её функции.</p>
+                        </div>
+                    </div>
+
+                    <div class="organism-content">
+                        <h3>Амёба обыкновенная</h3>
+                        <p>
+                            Передвигается с помощью ложноножек,
+                            которые также участвуют в захвате пищи.
+                        </p>
+                        <a href="#structure">Изучить строение ↗</a>
+
+                        <button class="details-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="amoeba-details">
+                            Подробнее <span>↓</span>
+                        </button>
+
+                        <div class="organism-details" id="amoeba-details" hidden>
+                            <p>
+                                Амёба постоянно меняет форму тела.
+                                Она образует временные выросты цитоплазмы —
+                                ложноножки, с помощью которых передвигается
+                                и захватывает пищу. Питание происходит
+                                путём фагоцитоза. Внутри клетки пища
+                                переваривается в пищеварительных вакуолях.
+                                Избыток воды удаляет сократительная вакуоль.
+                                Размножается амёба обычно делением клетки надвое.
+                            </p>
+                        </div>
+
+                        <a class="source-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Amoeba_proteus.jpg"
+                           target="_blank" rel="noopener noreferrer">
+                            Источник изображения: Wikimedia Commons
+                        </a>
+                    </div>
+                </article>
+
+                <!-- ЭВГЛЕНА -->
+                <article class="organism-card reveal">
+                    <div class="organism-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/3/33/FieldofEuglena.gracilis.jpg"
+                            alt="Эвглена зелёная под микроскопом"
+                            loading="lazy"
+                        >
+                        <span>02</span>
+                    </div>
+
+                    <div class="organism-model">
+                        <svg viewBox="0 0 400 280" class="cell-model" role="img" aria-label="Строение эвглены">
+                            <defs>
+                                <linearGradient id="euglenaBody" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#c4d7a4"/>
+                                    <stop offset="50%" stop-color="#7ea574"/>
+                                    <stop offset="100%" stop-color="#3d6a4a"/>
+                                </linearGradient>
+                                <radialGradient id="euglenaNucleus">
+                                    <stop offset="0%" stop-color="#e8d498"/>
+                                    <stop offset="100%" stop-color="#b09b62"/>
+                                </radialGradient>
+                                <linearGradient id="euglenaChloro" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#3d6a45"/>
+                                    <stop offset="100%" stop-color="#1f3d26"/>
+                                </linearGradient>
+                            </defs>
+
+                            <path class="model-part" data-organism-part="euglena:body"
+                                tabindex="0" role="button" aria-label="Клетка эвглены"
+                                d="M 95 105 C 85 80 95 55 120 48 C 145 42 175 55 200 75
+                                   C 230 98 265 130 295 165 C 315 188 320 210 305 225
+                                   C 290 240 260 240 235 228 C 205 215 175 195 145 170
+                                   C 120 150 100 130 95 105 Z"
+                                fill="url(#euglenaBody)" stroke="#c4d7a4" stroke-width="2.5"/>
+
+                            <path d="M 108 108 C 100 86 108 68 128 60 C 150 52 178 65 202 85
+                                   C 230 108 262 138 288 170 C 306 192 312 210 300 222
+                                   C 288 232 262 232 240 220 C 212 205 182 185 152 162
+                                   C 128 142 112 125 108 108 Z"
+                                fill="none" stroke="#c4d7a4" stroke-width="0.8" opacity="0.4"/>
+
+                            <path class="model-part" data-organism-part="euglena:flagellum"
+                                tabindex="0" role="button" aria-label="Жгутик"
+                                d="M 96 100 Q 70 78 55 45 Q 45 25 30 18 Q 22 15 18 25 Q 15 35 25 42"
+                                fill="none" stroke="#d2e2bb" stroke-width="3" stroke-linecap="round"/>
+
+                            <g class="model-part" data-organism-part="euglena:chloroplasts"
+                                tabindex="0" role="button" aria-label="Хлоропласты">
+                                <ellipse cx="138" cy="105" rx="10" ry="22" fill="url(#euglenaChloro)" transform="rotate(-35 138 105)"/>
+                                <ellipse cx="175" cy="102" rx="9" ry="21" fill="url(#euglenaChloro)" transform="rotate(20 175 102)"/>
+                                <ellipse cx="222" cy="135" rx="10" ry="22" fill="url(#euglenaChloro)" transform="rotate(40 222 135)"/>
+                                <ellipse cx="258" cy="172" rx="9" ry="21" fill="url(#euglenaChloro)" transform="rotate(50 258 172)"/>
+                                <ellipse cx="200" cy="170" rx="9" ry="20" fill="url(#euglenaChloro)" transform="rotate(35 200 170)"/>
+                                <ellipse cx="155" cy="145" rx="8" ry="19" fill="url(#euglenaChloro)" transform="rotate(25 155 145)"/>
+                            </g>
+
+                            <circle class="model-part" data-organism-part="euglena:nucleus"
+                                tabindex="0" role="button" aria-label="Ядро"
+                                cx="185" cy="155" r="19"
+                                fill="url(#euglenaNucleus)" stroke="#e8d498" stroke-width="2"/>
+                            <circle cx="185" cy="155" r="7" fill="#a0844c" opacity="0.6"/>
+
+                            <circle class="model-part" data-organism-part="euglena:eyespot"
+                                tabindex="0" role="button" aria-label="Светочувствительный глазок"
+                                cx="118" cy="82" r="7"
+                                fill="#d47a55" stroke="#f1b18a" stroke-width="2"/>
+                            <circle cx="118" cy="82" r="2.5" fill="#a8422a"/>
+
+                            <circle cx="128" cy="112" r="6" fill="#d5e5d1" fill-opacity="0.6" stroke="#e8f2e4" stroke-width="1"/>
+
+                            <g fill="#e8d498" opacity="0.55">
+                                <circle cx="215" cy="105" r="2"/><circle cx="235" cy="150" r="2"/>
+                                <circle cx="165" cy="190" r="2"/><circle cx="230" cy="195" r="1.8"/>
+                            </g>
+
+                            <g font-family="Manrope, sans-serif" font-size="9.5" fill="#c3d4c3" opacity="0.9">
+                                <text x="30" y="55" text-anchor="middle">Жгутик</text>
+                                <text x="118" y="65" text-anchor="middle">Глазок</text>
+                                <text x="310" y="130" text-anchor="middle">Хлоропласты</text>
+                                <text x="185" y="200" text-anchor="middle">Ядро</text>
+                            </g>
+                        </svg>
+
+                        <div class="model-info" data-organism-info="euglena">
+                            <strong>Выбери элемент модели</strong>
+                            <p>Нажми на часть эвглены, чтобы узнать о её функции.</p>
+                        </div>
+                    </div>
+
+                    <div class="organism-content">
+                        <h3>Эвглена зелёная</h3>
+                        <p>
+                            Имеет жгутик для передвижения
+                            и хлоропласты для фотосинтеза.
+                        </p>
+                        <a href="#structure">Изучить строение ↗</a>
+
+                        <button class="details-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="euglena-details">
+                            Подробнее <span>↓</span>
+                        </button>
+
+                        <div class="organism-details" id="euglena-details" hidden>
+                            <p>
+                                Эвглена передвигается с помощью жгутика.
+                                В её клетке есть хлоропласты, поэтому
+                                на свету она может создавать органические
+                                вещества в процессе фотосинтеза.
+                                При недостатке света эвглена способна
+                                получать готовые органические вещества.
+                                Светочувствительный глазок помогает
+                                ей ориентироваться по направлению света.
+                            </p>
+                        </div>
+
+                        <a class="source-credit"
+                           href="https://commons.wikimedia.org/wiki/File:FieldofEuglena.gracilis.jpg"
+                           target="_blank" rel="noopener noreferrer">
+                            Источник изображения: Wikimedia Commons
+                        </a>
+                    </div>
+                </article>
+
+                <!-- ИНФУЗОРИЯ -->
+                <article class="organism-card reveal">
+                    <div class="organism-image">
+                        <img
+                            src="https://upload.wikimedia.org/wikipedia/commons/7/71/Grupo_de_Paramecium_caudatum.jpg"
+                            alt="Инфузории-туфельки под микроскопом"
+                            loading="lazy"
+                        >
+                        <span>03</span>
+                    </div>
+
+                    <div class="organism-model">
+                        <svg viewBox="0 0 400 280" class="cell-model" role="img" aria-label="Строение инфузории">
+                            <defs>
+                                <linearGradient id="parameciumBody" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0%" stop-color="#d0dbb0"/>
+                                    <stop offset="50%" stop-color="#93b389"/>
+                                    <stop offset="100%" stop-color="#587d61"/>
+                                </linearGradient>
+                                <radialGradient id="parameciumMacro">
+                                    <stop offset="0%" stop-color="#e8d498"/>
+                                    <stop offset="100%" stop-color="#b49b62"/>
+                                </radialGradient>
+                                <radialGradient id="parameciumVacuole">
+                                    <stop offset="0%" stop-color="#eaf4e5"/>
+                                    <stop offset="100%" stop-color="#b5d1ae"/>
+                                </radialGradient>
+                            </defs>
+
+                            <path class="model-part" data-organism-part="paramecium:cilia"
+                                tabindex="0" role="button" aria-label="Реснички"
+                                d="M 55 145 C 55 115 80 95 115 88 C 155 80 200 82 240 88
+                                   C 280 95 320 105 345 125 C 365 142 370 165 355 185
+                                   C 335 208 295 222 250 228 C 200 234 145 230 105 218
+                                   C 75 208 55 180 55 145 Z"
+                                fill="none" stroke="#c8d8bd" stroke-width="12" opacity="0.28"
+                                pointer-events="stroke" stroke-linejoin="round"/>
+
+                            <path class="model-part" data-organism-part="paramecium:body"
+                                tabindex="0" role="button" aria-label="Тело инфузории"
+                                d="M 55 145 C 55 115 80 95 115 88 C 155 80 200 82 240 88
+                                   C 280 95 320 105 345 125 C 365 142 370 165 355 185
+                                   C 335 208 295 222 250 228 C 200 234 145 230 105 218
+                                   C 75 208 55 180 55 145 Z"
+                                fill="url(#parameciumBody)" stroke="none"/>
+
+                            <path d="M 55 145 C 55 115 80 95 115 88 C 155 80 200 82 240 88
+                                   C 280 95 320 105 345 125 C 365 142 370 165 355 185
+                                   C 335 208 295 222 250 228 C 200 234 145 230 105 218
+                                   C 75 208 55 180 55 145 Z"
+                                fill="none" stroke="#c8d8bd" stroke-width="3.5"
+                                stroke-dasharray="1.5 4" stroke-linecap="round"/>
+
+                            <path class="model-part" data-organism-part="paramecium:macronucleus"
+                                tabindex="0" role="button" aria-label="Большое ядро"
+                                d="M 155 130 Q 165 120 185 125 Q 200 130 205 145 Q 210 165 195 178
+                                   Q 175 188 155 180 Q 140 172 140 155 Q 140 140 155 130 Z"
+                                fill="url(#parameciumMacro)" stroke="#e8d498" stroke-width="2"/>
+                            <ellipse cx="172" cy="155" rx="8" ry="6" fill="#a0844c" opacity="0.5"/>
+
+                            <circle class="model-part" data-organism-part="paramecium:micronucleus"
+                                tabindex="0" role="button" aria-label="Малое ядро"
+                                cx="218" cy="155" r="7"
+                                fill="#e8d498" stroke="#c4a86a" stroke-width="1.5"/>
+
+                            <circle class="model-part" data-organism-part="paramecium:food"
+                                tabindex="0" role="button" aria-label="Пищеварительная вакуоль"
+                                cx="275" cy="140" r="12"
+                                fill="#c6a978" stroke="#e4d1a7" stroke-width="2"/>
+                            <circle cx="272" cy="138" r="2.5" fill="#a8834a" opacity="0.7"/>
+                            <circle cx="278" cy="142" r="2" fill="#a8834a" opacity="0.5"/>
+
+                            <circle class="model-part" data-organism-part="paramecium:contractile"
+                                tabindex="0" role="button" aria-label="Сократительная вакуоль"
+                                cx="105" cy="130" r="12"
+                                fill="url(#parameciumVacuole)" stroke="#edf4e9" stroke-width="2"/>
+                            <g fill="none" stroke="#b5d1ae" stroke-width="1.2" opacity="0.9">
+                                <path d="M 105 130 L 105 118"/><path d="M 105 130 L 117 124"/>
+                                <path d="M 105 130 L 117 136"/><path d="M 105 130 L 105 142"/>
+                                <path d="M 105 130 L 93 136"/><path d="M 105 130 L 93 124"/>
+                            </g>
+
+                            <path class="model-part" data-organism-part="paramecium:oral"
+                                tabindex="0" role="button" aria-label="Клеточный рот"
+                                d="M 130 105 Q 160 115 175 135 Q 182 148 175 162 Q 165 170 155 165
+                                   Q 160 152 155 140 Q 145 122 125 115 Z"
+                                fill="#2a4534" opacity="0.75" stroke="#3d5a45" stroke-width="1.5"/>
+
+                            <circle cx="325" cy="172" r="8" fill="#d5e5d1" fill-opacity="0.55" stroke="#e8f2e4" stroke-width="1.5"/>
+                            <circle cx="230" cy="200" r="8" fill="#c6a978" fill-opacity="0.75" stroke="#e4d1a7" stroke-width="1.5"/>
+                            <circle cx="290" cy="200" r="7" fill="#c6a978" fill-opacity="0.75" stroke="#e4d1a7" stroke-width="1.5"/>
+
+                            <g font-family="Manrope, sans-serif" font-size="9.5" fill="#c3d4c3" opacity="0.9">
+                                <text x="80" y="112" text-anchor="middle">Сокр. вакуоль</text>
+                                <text x="172" y="205" text-anchor="middle">Б. ядро</text>
+                                <text x="218" y="182" text-anchor="middle" font-size="8.5">М. ядро</text>
+                                <text x="275" y="120" text-anchor="middle">Пищ. вакуоль</text>
+                                <text x="145" y="95" text-anchor="middle">Кл. рот</text>
+                                <text x="290" y="115" text-anchor="end">Реснички</text>
+                            </g>
+                        </svg>
+
+                        <div class="model-info" data-organism-info="paramecium">
+                            <strong>Выбери элемент модели</strong>
+                            <p>Нажми на часть инфузории, чтобы узнать о её функции.</p>
+                        </div>
+                    </div>
+
+                    <div class="organism-content">
+                        <h3>Инфузория-туфелька</h3>
+                        <p>
+                            Передвигается благодаря многочисленным
+                            коротким ресничкам.
+                        </p>
+                        <a href="#structure">Изучить строение ↗</a>
+
+                        <button class="details-button"
+                                type="button"
+                                aria-expanded="false"
+                                aria-controls="paramecium-details">
+                            Подробнее <span>↓</span>
+                        </button>
+
+                        <div class="organism-details" id="paramecium-details" hidden>
+                            <p>
+                                Тело инфузории покрыто многочисленными
+                                ресничками, которые помогают ей двигаться.
+                                Пища поступает через клеточный рот
+                                и клеточную глотку, а затем переваривается
+                                в пищеварительных вакуолях.
+                                У инфузории есть два типа ядер:
+                                большое (макронуклеус) и малое
+                                (микронуклеус). Сократительные вакуоли
+                                участвуют в удалении избытка воды.
+                            </p>
+                        </div>
+
+                        <a class="source-credit"
+                           href="https://commons.wikimedia.org/wiki/File:Grupo_de_Paramecium_caudatum.jpg"
+                           target="_blank" rel="noopener noreferrer">
+                            Источник изображения: Wikimedia Commons
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- СТРОЕНИЕ -->
+    <section class="structure section" id="structure">
+        <div class="container">
+            <div class="section-heading reveal">
+                <div>
+                    <h2>Строение клетки</h2>
+                </div>
+                <p class="section-intro">
+                    Нажми на часть клетки или на её название,
+                    чтобы узнать больше.
+                </p>
+            </div>
+
+            <div class="structure-panel reveal">
+                <div class="structure-visual">
+                    <div class="structure-cell">
+                        <svg viewBox="0 0 420 340" class="cell-structure-svg" role="img" aria-label="Схема строения клетки простейшего">
+                            <defs>
+                                <radialGradient id="cellCyto" cx="50%" cy="50%">
+                                    <stop offset="0%" stop-color="#4a6b52"/>
+                                    <stop offset="100%" stop-color="#20342a"/>
+                                </radialGradient>
+                                <radialGradient id="cellNucleus">
+                                    <stop offset="0%" stop-color="#f0e0a4"/>
+                                    <stop offset="100%" stop-color="#c2a86e"/>
+                                </radialGradient>
+                                <radialGradient id="cellVacuole">
+                                    <stop offset="0%" stop-color="#eaf4e5"/>
+                                    <stop offset="100%" stop-color="#b5d1ae"/>
+                                </radialGradient>
+                            </defs>
+
+                            <ellipse class="structure-part structure-cytoplasm"
+                                data-part="cytoplasm"
+                                tabindex="0" role="button" aria-label="Цитоплазма"
+                                cx="210" cy="175" rx="172" ry="142"
+                                fill="url(#cellCyto)"/>
+
+                            <g fill="#c3d4c3" opacity="0.55">
+                                <circle cx="135" cy="115" r="2.5"/><circle cx="170" cy="85" r="2"/>
+                                <circle cx="100" cy="180" r="2.5"/><circle cx="150" cy="225" r="2"/>
+                                <circle cx="280" cy="130" r="2.5"/><circle cx="320" cy="175" r="2"/>
+                                <circle cx="290" cy="225" r="2.5"/><circle cx="240" cy="265" r="2"/>
+                                <circle cx="155" cy="270" r="2.5"/><circle cx="90" cy="140" r="2"/>
+                                <circle cx="255" cy="90" r="2"/><circle cx="180" cy="255" r="2"/>
+                                <circle cx="110" cy="240" r="2"/><circle cx="345" cy="140" r="2"/>
+                            </g>
+
+                            <circle class="structure-part structure-nucleus"
+                                data-part="nucleus"
+                                tabindex="0" role="button" aria-label="Ядро"
+                                cx="210" cy="175" r="60"
+                                fill="url(#cellNucleus)" stroke="#f0e0a4" stroke-width="3"/>
+                            <circle cx="210" cy="175" r="22" fill="#a0844c" opacity="0.75"/>
+                            <circle cx="203" cy="168" r="4" fill="#8a6e3a" opacity="0.6"/>
+
+                            <circle class="structure-part structure-vacuole"
+                                data-part="vacuole"
+                                tabindex="0" role="button" aria-label="Вакуоль"
+                                cx="330" cy="112" r="34"
+                                fill="url(#cellVacuole)" stroke="#e8f2e4" stroke-width="2.5"/>
+                            <circle cx="330" cy="112" r="18" fill="none" stroke="#b5d1ae" stroke-width="1" opacity="0.7"/>
+
+                            <circle cx="108" cy="242" r="14" fill="#d5e5d1" fill-opacity="0.5" stroke="#c3d4c3" stroke-width="1.5"/>
+                            <circle cx="340" cy="222" r="11" fill="#d5e5d1" fill-opacity="0.5" stroke="#c3d4c3" stroke-width="1.5"/>
+
+                            <ellipse class="structure-part structure-membrane"
+                                data-part="membrane"
+                                tabindex="0" role="button" aria-label="Клеточная мембрана"
+                                cx="210" cy="175" rx="178" ry="148"
+                                fill="none" stroke="#91aa96" stroke-width="7"
+                                pointer-events="stroke"/>
+
+                            <g font-family="Manrope, sans-serif" font-size="10" fill="#c3d4c3" opacity="0.9">
+                                <text x="210" y="42" text-anchor="middle">Клеточная мембрана</text>
+                                <text x="42" y="180" text-anchor="middle">Цито-</text>
+                                <text x="42" y="192" text-anchor="middle">плазма</text>
+                                <text x="210" y="245" text-anchor="middle" fill="#edf2eb">Ядро</text>
+                                <text x="330" y="160" text-anchor="middle" fill="#edf2eb">Вакуоль</text>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="structure-description">
+                    <div class="structure-info" aria-live="polite">
+                        <h3 id="structure-info-title">Выбери часть клетки</h3>
+                        <p id="structure-info-text">
+                            Нажми на элемент схемы или на один из пунктов
+                            ниже — здесь появится его описание.
+                        </p>
+                    </div>
+
+                    <div class="structure-item" data-part="membrane" tabindex="0" role="button">
+                        <span>01</span>
+                        <div>
+                            <h3>Клеточная мембрана</h3>
+                            <p>Ограничивает клетку и регулирует обмен веществ с окружающей средой.</p>
+                        </div>
+                    </div>
+
+                    <div class="structure-item" data-part="cytoplasm" tabindex="0" role="button">
+                        <span>02</span>
+                        <div>
+                            <h3>Цитоплазма</h3>
+                            <p>Внутренняя среда клетки, в которой находятся клеточные структуры.</p>
+                        </div>
+                    </div>
+
+                    <div class="structure-item" data-part="nucleus" tabindex="0" role="button">
+                        <span>03</span>
+                        <div>
+                            <h3>Ядро</h3>
+                            <p>Содержит наследственную информацию и управляет процессами клетки.</p>
+                        </div>
+                    </div>
+
+                    <div class="structure-item" data-part="vacuole" tabindex="0" role="button">
+                        <span>04</span>
+                        <div>
+                            <h3>Вакуоли</h3>
+                            <p>Участвуют в хранении веществ и удалении избытка воды.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="structure-note">
+                Схема условная: набор и особенности клеточных структур
+                различаются у разных простейших.
+            </p>
+        </div>
+    </section>
+
+    <!-- ЖИЗНЕДЕЯТЕЛЬНОСТЬ -->
+    <section class="life section" id="life">
+        <div class="container">
+            <div class="section-heading reveal">
+                <div>
+                    <h2>Как устроена их жизнь?</h2>
+                </div>
+                <p class="section-intro">
+                    Четыре ключевых процесса, которые одна клетка
+                    выполняет самостоятельно.
+                </p>
+            </div>
+
+            <div class="life-grid">
+
+                <!-- ПИТАНИЕ -->
+                <article class="life-card reveal" data-number="01">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="lifeCell1">
+                                    <stop offset="0%" stop-color="#cbdab7"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                            </defs>
+                            <path d="M15 55 Q10 35 25 25 Q40 18 50 28 Q55 35 55 45 Q55 55 50 62 Q40 72 25 68 Q15 65 15 55 Z" fill="url(#lifeCell1)" opacity="0.9"/>
+                            <circle cx="72" cy="42" r="10" fill="#d9a86b" stroke="#f0d19a" stroke-width="2"/>
+                            <circle cx="72" cy="42" r="4" fill="#8b6534" opacity="0.5"/>
+                            <path d="M50 30 Q65 30 72 35" stroke="#cbdab7" stroke-width="3" fill="none" stroke-linecap="round"/>
+                            <path d="M50 55 Q65 50 72 50" stroke="#cbdab7" stroke-width="3" fill="none" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="life-number">01</span>
+                    <h3>Питание</h3>
+                    <p>
+                        Простейшие получают питательные вещества разными
+                        способами: захватывают пищу или создают
+                        органические вещества при фотосинтезе.
+                    </p>
+                </article>
+
+                <!-- ДЫХАНИЕ -->
+                <article class="life-card reveal" data-number="02">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="lifeCell2">
+                                    <stop offset="0%" stop-color="#cbdab7"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                            </defs>
+                            <circle cx="50" cy="50" r="22" fill="url(#lifeCell2)" opacity="0.9"/>
+                            <circle cx="50" cy="50" r="8" fill="#a0844c" opacity="0.5"/>
+                            <path d="M50 16 L50 26" stroke="#cbdab7" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M46 22 L50 26 L54 22" fill="none" stroke="#cbdab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <text x="50" y="12" text-anchor="middle" font-size="10" fill="#cbdab7" font-weight="700">O₂</text>
+                            <path d="M50 74 L50 84" stroke="#e8d498" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M46 80 L50 84 L54 80" fill="none" stroke="#e8d498" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <text x="50" y="96" text-anchor="middle" font-size="10" fill="#e8d498" font-weight="700">CO₂</text>
+                        </svg>
+                    </div>
+                    <span class="life-number">02</span>
+                    <h3>Дыхание</h3>
+                    <p>
+                        Газообмен у многих простейших происходит
+                        через поверхность клетки.
+                    </p>
+                </article>
+
+                <!-- ПЕРЕДВИЖЕНИЕ -->
+                <article class="life-card reveal" data-number="03">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="lifeCell3">
+                                    <stop offset="0%" stop-color="#cbdab7"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                            </defs>
+                            <line x1="6" y1="46" x2="20" y2="46" stroke="#cbdab7" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                            <line x1="9" y1="56" x2="22" y2="56" stroke="#cbdab7" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                            <line x1="6" y1="66" x2="20" y2="66" stroke="#cbdab7" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                            <path d="M25 56 Q25 40 40 32 Q55 26 68 35 Q80 45 78 58 Q75 70 60 74 Q45 78 32 70 Q22 62 25 56 Z" fill="url(#lifeCell3)" opacity="0.9"/>
+                            <path d="M78 55 Q88 50 92 42 Q95 34 90 28" stroke="#d2e2bb" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                            <path d="M60 90 L85 90" stroke="#cbdab7" stroke-width="2" stroke-linecap="round"/>
+                            <path d="M80 86 L85 90 L80 94" fill="none" stroke="#cbdab7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <span class="life-number">03</span>
+                    <h3>Передвижение</h3>
+                    <p>
+                        Для движения используются ложноножки,
+                        жгутики или реснички.
+                    </p>
+                </article>
+
+                <!-- РАЗМНОЖЕНИЕ -->
+                <article class="life-card reveal" data-number="04">
+                    <div class="life-icon">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="lifeCell4">
+                                    <stop offset="0%" stop-color="#cbdab7"/>
+                                    <stop offset="100%" stop-color="#5d7d58"/>
+                                </radialGradient>
+                            </defs>
+                            <path d="M18 50 Q15 30 30 22 Q45 16 50 30 Q53 42 50 50 Q50 62 45 70 Q35 82 22 76 Q12 68 18 50 Z" fill="url(#lifeCell4)" opacity="0.9"/>
+                            <path d="M82 50 Q85 30 70 22 Q55 16 50 30 Q47 42 50 50 Q50 62 55 70 Q65 82 78 76 Q88 68 82 50 Z" fill="url(#lifeCell4)" opacity="0.9"/>
+                            <path d="M50 20 L50 80" stroke="#cbdab7" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6"/>
+                            <circle cx="32" cy="50" r="6" fill="#e8d498" opacity="0.9"/>
+                            <circle cx="68" cy="50" r="6" fill="#e8d498" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="life-number">04</span>
+                    <h3>Размножение</h3>
+                    <p>
+                        Многие простейшие размножаются бесполым
+                        путём — делением клетки надвое.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+<footer class="footer">
+    <div class="container footer-content">
+        <p>Мир простейших</p>
+        <span>Биология · 8 класс</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
